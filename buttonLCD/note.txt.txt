@@ -1,0 +1,1 @@
+Simple program to enable/disable an LCD screen and LED with a button. First usage attempt with the LCD component.
